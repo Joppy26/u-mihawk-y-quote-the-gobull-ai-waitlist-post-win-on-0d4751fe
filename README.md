@@ -49,9 +49,12 @@ Node 22.18 or later, standard library only:
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`main.ts` validates that `POST.json` names an X post URL and copies it to
-the output directory. It uses no network, clock or randomness, so repeated
-runs write identical bytes.
+`main.ts` validates that `POST.json`'s `url` field is a canonical X post
+URL (https on x.com/twitter.com, a 1-15 character handle, a numeric post
+id, no query string or fragment; one trailing slash is allowed) and then
+copies the file byte-for-byte to the output directory. Validation errors
+name the offending field. It uses no network, clock or randomness, so
+repeated runs write identical bytes.
 
 ## Scoring
 
