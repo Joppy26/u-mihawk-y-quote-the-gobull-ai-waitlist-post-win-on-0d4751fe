@@ -8,9 +8,9 @@ picture and a line in my own voice on why a reader should join the waitlist
 at gobull.ai. Places go by the post's likes + reposts + quotes; the top 15
 share $50. Deadline 2026-12-29T09:00:00Z.
 
-> **Placeholder notice:** `POST.json` currently holds a placeholder URL
-> (`https://x.com/0xJoppy/status/1000000000000000000`). It is replaced with
-> the real post URL once the post is live, before submission.
+Live post: https://x.com/0xJoppy/status/2137494393242185986
+(posted 2026-12-28 via Buffer as a native quote of the sponsor's post,
+with gobull.png attached; the same URL is in `POST.json`).
 
 ## The post
 
